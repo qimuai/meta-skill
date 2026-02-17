@@ -1,6 +1,6 @@
 ---
 name: meta-skill
-description: Meta-skill for systematic Claude Code Skills lifecycle management. Use when users want to discover, evaluate, create, deploy, or optimize skills. This skill provides a five-stage framework: Discovery, Evaluation, Creation, Deployment, and Optimization.
+description: "Meta-skill for systematic Claude Code Skills lifecycle management. Use when users want to discover, evaluate, create, deploy, or optimize skills. This skill provides a five-stage framework: Discovery, Evaluation, Creation, Deployment, and Optimization."
 ---
 
 # Meta-Skill
